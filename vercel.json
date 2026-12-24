@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/liquid-glass.html", "destination": "/", "permanent": true }
+  ]
+}
